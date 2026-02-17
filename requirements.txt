@@ -1,0 +1,1 @@
+# Core dependencies\nfastapi==0.109.0\nuvicorn[standard]==0.27.0\npydantic==2.5.3\n\n# Testing dependencies\npytest==7.4.4\npytest-cov==4.1.0\npytest-asyncio==0.23.3\nhypothesis==6.98.3\n\n# Development dependencies\nblack==24.1.1\nruff==0.1.14\nmypy==1.8.0\n
